@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Software Engineer Portfolio showcasing projects and skills">
+    <title>Portfolio | Software Engineer</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@700&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <header class="fixed-header">
+        <nav class="container">
+            <div class="logo">PORTFOLIO<span class="dot">.</span></div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-content">
+                <h1 class="glitch-text" data-text="Royal Thomas">Royal Thomas</h1>
+                <p class="hero-subtitle">Full Stack Developer | MERN Stack</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="container section-padding reveal">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>About Me</h2>
+                    <p class="section-desc">Full Stack Developer with hands-on experience in building responsive and
+                        scalable web applications using the MERN stack (MongoDB, Express.js, React, and Node.js). Strong
+                        understanding of REST API integration, database management, and modern UI/UX
+                        practices.</p>
+                    <p><strong>Education:</strong> B.Tech in Computer Science Engineering (2021–2025) from MGM College
+                        of Engineering and Technology.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3>2025</h3>
+                            <p>Graduated</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>6 Mo</h3>
+                            <p>Experience</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="container section-padding reveal">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-tags">
+                        <span>HTML5/CSS3</span>
+                        <span>JavaScript (ES6+)</span>
+                        <span>React.js</span>
+                        <span>Tailwind CSS</span>
+                        <span>Bootstrap</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend & Database</h3>
+                    <div class="skill-tags">
+                        <span>Node.js</span>
+                        <span>Express.js</span>
+                        <span>MongoDB</span>
+                        <span>REST APIs</span>
+                        <span>Axios</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools</h3>
+                    <div class="skill-tags">
+                        <span>Git/GitHub</span>
+                        <span>VS Code</span>
+                        <span>Chrome DevTools</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="container section-padding reveal">
+            <h2>Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2426&auto=format&fit=crop"
+                        alt="Admin Dashboard" class="project-image">
+                    <div class="card-content">
+                        <h3>Shop.co - Admin Dashboard</h3>
+                        <p>A fully responsive Admin Dashboard for e-commerce. Features include dynamic user forms,
+                            real-time list updates via REST APIs, and efficient state management.</p>
+                        <div class="card-tags">
+                            <span>React.js</span>
+                            <span>Tailwind CSS</span>
+                            <span>REST APIs</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="https://github.com/Royu23/ecomdisplay" class="link-text" target="_blank">View
+                                Code</a>
+                            <a href="https://ecomdisplay.onrender.com/" class="link-text" target="_blank">Live Demo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+
+                <!-- Project 3 -->
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?q=80&w=2574&auto=format&fit=crop"
+                        alt="YouTube Clone" class="project-image">
+                    <div class="card-content">
+                        <h3>YouTube Clone</h3>
+                        <p>A video streaming application mimicking core YouTube features like video playback and search.
+                        </p>
+                        <div class="card-tags">
+                            <span>React</span>
+                            <span>API Integration</span>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="#" class="link-text">View Code</a>
+                            <a href="#" class="link-text">Live Demo</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="container section-padding contact-section reveal">
+            <div class="contact-content">
+                <h2>Get In Touch</h2>
+                <p class="contact-subtitle">Have a project in mind? Let's work together to build something great.</p>
+                <div class="contact-actions">
+                    <a href="mailto:hello@example.com" class="btn btn-primary">Say Hello</a>
+                </div>
+                <div class="social-links">
+                    <a href="#">GitHub</a>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Software Engineer. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
